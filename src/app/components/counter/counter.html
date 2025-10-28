@@ -1,0 +1,24 @@
+<div class="counter-container">
+  <button class="btn decrement" (click)="decrement()">-</button>
+
+  <div class="counter">
+    <!-- <lucide-icon [img]="Pyramid" class="pyramid-icon"></lucide-icon> -->
+    <lucide-icon name="pyramid" [size]="48" color="red" [strokeWidth]="1"></lucide-icon>
+
+    <h2>Angular Counter</h2>
+
+    <p class="counter-display">
+      Current Count: @if(count>0){
+      <span class="positive">{{ count }}</span>
+      } @else if(count < 0){
+      <span class="negative">{{ count }}</span>
+      } @else{
+      <span class="neutral">{{ count }}</span>
+      }
+    </p>
+
+    <button class="btn reset" (click)="reset()">Reset</button>
+  </div>
+
+  <button class="btn increment" (click)="increment()">+</button>
+</div>
